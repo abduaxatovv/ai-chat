@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuralChat AI — Your Intelligent Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="ai-background">
+        <div class="neural-network">
+            <div class="node node-1"></div>
+            <div class="node node-2"></div>
+            <div class="node node-3"></div>
+            <div class="node node-4"></div>
+            <div class="node node-5"></div>
+            <div class="connection conn-1"></div>
+            <div class="connection conn-2"></div>
+            <div class="connection conn-3"></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">NeuralChat</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#demo">Demo</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-ghost">Sign In</button>
+                <button class="btn btn-primary">Get Started Free</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse"></span>
+                        <span>GPT-4 Powered • Now Available</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Your AI Assistant<br>
+                        <span class="gradient-text">That Actually Understands</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        NeuralChat goes beyond simple chatbots. It understands context, remembers conversations, 
+                        and provides intelligent responses that feel genuinely human.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg">
+                            Start Free Trial
+                            <span class="btn-arrow">→</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lg">
+                            Watch Demo
+                            <span class="play-icon">▶</span>
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-value">2M+</span>
+                            <span class="stat-label">Active Users</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">50+</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">99.9%</span>
+                            <span class="stat-label">Uptime</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="chat-window">
+                        <div class="chat-header">
+                            <div class="chat-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="chat-title">NeuralChat AI</span>
+                            <span class="chat-status">● Online</span>
+                        </div>
+                        <div class="chat-messages">
+                            <div class="message message-user">
+                                <div class="message-content">
+                                    Explain quantum computing in simple terms
+                                </div>
+                            </div>
+                            <div class="message message-ai">
+                                <div class="message-avatar">🧠</div>
+                                <div class="message-content">
+                                    Quantum computing uses <strong>qubits</strong> instead of regular bits. While a normal bit can only be 0 or 1, a qubit can be both at once through <em>superposition</em>. This allows quantum computers to explore many possibilities simultaneously, making them incredibly powerful for certain problems like cryptography and drug discovery.
+                                </div>
+                            </div>
+                            <div class="message message-user">
+                                <div class="message-content">
+                                    Can you write a Python function for that?
+                                </div>
+                            </div>
+                            <div class="message message-ai typing">
+                                <div class="message-avatar">🧠</div>
+                                <div class="message-content">
+                                    <div class="typing-indicator">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" placeholder="Ask me anything..." class="input-field">
+                            <button class="send-btn">
+                                <span>↑</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Features</span>
+                    <h2>Why Choose <span class="gradient-text">NeuralChat</span>?</h2>
+                    <p>Experience the future of AI conversation with features designed for productivity</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card feature-card-large">
+                        <div class="feature-icon">💡</div>
+                        <h3>Context Awareness</h3>
+                        <p>NeuralChat remembers your entire conversation history, allowing it to provide relevant and contextual responses without repeating yourself.</p>
+                        <div class="feature-visual">
+                            <div class="context-demo">
+                                <div class="context-item active">Message 1</div>
+                                <div class="context-arrow">→</div>
+                                <div class="context-item active">Message 2</div>
+                                <div class="context-arrow">→</div>
+                                <div class="context-item active">Message 3</div>
+                                <div class="context-arrow">→</div>
+                                <div class="context-item">Current</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Lightning Fast</h3>
+                        <p>Get responses in milliseconds, not seconds. Our optimized inference engine ensures real-time conversation flow.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Enterprise Security</h3>
+                        <p>End-to-end encryption, SOC 2 compliance, and private cloud deployment options for sensitive data.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>50+ Languages</h3>
+                        <p>Communicate in any language with native-quality translations and multilingual understanding.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🔌</div>
+                        <h3>API Integration</h3>
+                        <p>Seamlessly integrate NeuralChat into your apps with our RESTful API and SDKs for all major languages.</p>
+                    </div>
+
+                    <div class="feature-card feature-card-code">
+                        <div class="feature-icon">💻</div>
+                        <h3>Code Generation</h3>
+                        <p>Write, debug, and optimize code in any programming language with intelligent suggestions.</p>
+                        <div class="code-block">
+                            <pre><code><span class="code-keyword">def</span> <span class="code-function">fibonacci</span>(n):
+    <span class="code-keyword">if</span> n <= 1:
+        <span class="code-keyword">return</span> n
+    <span class="code-keyword">return</span> fibonacci(n-1) + fibonacci(n-2)
+
+<span class="code-comment"># Optimized with memoization</span>
+<span class="code-keyword">from</span> functools <span class="code-keyword">import</span> lru_cache
+
+<span class="code-decorator">@lru_cache</span>(maxsize=<span class="code-number">None</span>)
+<span class="code-keyword">def</span> <span class="code-function">fib_optimized</span>(n):
+    <span class="code-keyword">if</span> n <= 1:
+        <span class="code-keyword">return</span> n
+    <span class="code-keyword">return</span> fib_optimized(n-1) + fib_optimized(n-2)</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="use-cases">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Use Cases</span>
+                    <h2>Powering <span class="gradient-text">Every Industry</span></h2>
+                </div>
+
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <div class="use-case-icon">🏥</div>
+                        <h3>Healthcare</h3>
+                        <p>Medical research assistance, patient support, and clinical documentation.</p>
+                        <span class="use-case-tag">HIPAA Compliant</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">📚</div>
+                        <h3>Education</h3>
+                        <p>Personalized tutoring, homework help, and adaptive learning experiences.</p>
+                        <span class="use-case-tag">K-12 & Higher Ed</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">💼</div>
+                        <h3>Business</h3>
+                        <p>Customer support automation, content creation, and data analysis.</p>
+                        <span class="use-case-tag">Enterprise Ready</span>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">🎨</div>
+                        <h3>Creative</h3>
+                        <p>Writing assistance, brainstorming, and creative content generation.</p>
+                        <span class="use-case-tag">Content Studio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Pricing</span>
+                    <h2>Simple, <span class="gradient-text">Transparent</span> Pricing</h2>
+                    <p>No hidden fees. Cancel anytime.</p>
+                </div>
+
+                <div class="pricing-toggle">
+                    <span class="toggle-label active">Monthly</span>
+                    <button class="toggle-switch"></button>
+                    <span class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Free</h3>
+                            <div class="price">$0<span>/month</span></div>
+                            <p>Perfect for personal use</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>100 messages/day</li>
+                            <li>Basic AI model</li>
+                            <li>5 conversation threads</li>
+                            <li>Web access only</li>
+                            <li>Community support</li>
+                        </ul>
+                        <button class="btn btn-secondary btn-block">Get Started</button>
+                    </div>
+
+                    <div class="pricing-card featured">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Pro</h3>
+                            <div class="price">$29<span>/month</span></div>
+                            <p>For power users</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Unlimited messages</li>
+                            <li>Advanced AI model</li>
+                            <li>Unlimited threads</li>
+                            <li>API access</li>
+                            <li>Priority support</li>
+                            <li>Custom instructions</li>
+                        </ul>
+                        <button class="btn btn-primary btn-block">Start Free Trial</button>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <div class="price">Custom</div>
+                            <p>For teams and organizations</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Everything in Pro</li>
+                            <li>Private deployment</li>
+                            <li>Custom model training</li>
+                            <li>SSO & SAML</li>
+                            <li>Dedicated support</li>
+                            <li>SLA guarantee</li>
+                        </ul>
+                        <button class="btn btn-secondary btn-block">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="demo">
+            <div class="container">
+                <div class="demo-card">
+                    <div class="demo-content">
+                        <h2>Try NeuralChat <span class="gradient-text">Right Now</span></h2>
+                        <p>Experience the power of advanced AI conversation. No signup required.</p>
+                        <div class="demo-input-wrapper">
+                            <input type="text" placeholder="Ask me anything..." class="demo-input">
+                            <button class="btn btn-primary">Try Now</button>
+                        </div>
+                        <div class="demo-examples">
+                            <span class="example-tag">Try:</span>
+                            <button class="example-btn">Explain relativity</button>
+                            <button class="example-btn">Write a haiku</button>
+                            <button class="example-btn">Debug my code</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🧠</span>
+                        <span class="logo-text">NeuralChat</span>
+                    </a>
+                    <p>Making AI accessible to everyone through intelligent conversation.</p>
+                    <div class="social-links">
+                        <a href="#">𝕏</a>
+                        <a href="#">in</a>
+                        <a href="#">gh</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeuralChat AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
